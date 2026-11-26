@@ -20,6 +20,8 @@ Este repositorio reúne el sistema bajo prueba **Roomies San Carlos** y el ciclo
 
 El informe conserva los hallazgos abiertos de dependencias (DEF-03) y documentación (DEF-04). El cierre del ciclo de QA no equivale a aprobación de despliegue en producción.
 
+Una segunda ejecución desde este repositorio, el 26 de noviembre, volvió a pasar 292/292, 365/365 y 10/10. Sus salidas están en `qa/evidencia/phpunit_repeticion_repositorio.txt`, `vitest_repeticion_repositorio.txt` y `resultados_e2e.json`.
+
 ## Reproducir
 
 El [README de RoomSearch](README.md) explica cómo levantar MySQL, Laravel y Vite. Después, con los servicios y datos semilla listos:

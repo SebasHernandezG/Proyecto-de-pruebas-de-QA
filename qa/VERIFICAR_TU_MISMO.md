@@ -19,6 +19,8 @@ cd ..
 
 Si `backend/.env` ya existe, omite `Copy-Item` y `key:generate`; no sobrescribas una configuración en uso. `migrate --seed` prepara la base de desarrollo `roomies`. El archivo `.env` y las dependencias instaladas no se publican en Git.
 
+**En esta computadora**, la copia anterior de RoomSearch ya tiene un contenedor MySQL con los 19 datos semilla en el puerto 3308. Si `docker compose up -d mysql` informa que el puerto está ocupado por `roomsearch-qa-mysql-1`, deja ese contenedor encendido y omite tanto la orden `docker compose exec ...` como `php artisan migrate --seed`: las dos bases ya están preparadas. Las demás órdenes se ejecutan igual desde este repositorio. En una computadora nueva, sigue el bloque completo.
+
 ## 2. Repetir las pruebas automáticas
 
 ```powershell

@@ -1,0 +1,16 @@
+
+> frontend@0.0.0 test
+> vitest run --testTimeout 15000
+
+
+ RUN  v5.0.4 C:/Users/Jeff/OneDrive/Documentos/ChatGPT/Proyecto-de-pruebas-de-QA/frontend
+
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ Test Files  21 passed (21)
+      Tests  365 passed (365)
+   Start at  12:17:04
+   Duration  9.64s (environment 71%, setup 13%, transform 7%, tests 5%, import 4%)
+
+    Isolate  21 workers spawned · ~3.17s startup each (spawn + environment, per file)
+             at least ~2.88s faster with isolate: false — reuses workers across files instead of one per file

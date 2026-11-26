@@ -7,6 +7,8 @@
 
 ## Reproducir las pruebas en esta computadora
 
+La guía principal para repetir suites y probar tres flujos manualmente es `qa/VERIFICAR_TU_MISMO.md`. En esta computadora el puerto 3308 ya lo usa el MySQL sembrado de la copia anterior; la guía explica cómo usarlo sin iniciar otro contenedor.
+
 Desde la raíz de RoomSearch:
 
 ```powershell
