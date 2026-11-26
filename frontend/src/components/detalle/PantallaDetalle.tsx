@@ -52,6 +52,7 @@ export default function PantallaDetalle() {
 
   const [estado, setEstado] = useState<'cargando' | 'listo' | 'error' | 'no-existe'>('cargando');
   const [inmueble, setInmueble] = useState<Property | null>(null);
+  const [interesado, setInteresado] = useState(false);
   const avisar = useAvisos();
 
   const numero = Number(id);
@@ -158,8 +159,6 @@ export default function PantallaDetalle() {
     para el resto de la sesion. Cuando exista el endpoint, se cambia
     la funcion de este manejador y nada mas.
   */
-  const [interesado, setInteresado] = useState(false);
-
   function alInteresar() {
     setInteresado(true);
 
