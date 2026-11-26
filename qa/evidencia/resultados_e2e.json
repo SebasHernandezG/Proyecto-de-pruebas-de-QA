@@ -1,0 +1,66 @@
+{
+  "fecha_utc": "2026-11-26T05:51:59.967904+00:00",
+  "navegador": "Google Chrome (Playwright)",
+  "casos": [
+    {
+      "codigo": "API-01",
+      "descripcion": "Listado público de inmuebles",
+      "resultado": "APROBADO",
+      "detalle": "HTTP 200; 19 inmuebles en la página"
+    },
+    {
+      "codigo": "API-02",
+      "descripcion": "Filtro por tipo de inmueble",
+      "resultado": "APROBADO",
+      "detalle": "HTTP 200; 7 resultados, todos apartamento"
+    },
+    {
+      "codigo": "API-03",
+      "descripcion": "Rechazo de rango de precio invertido",
+      "resultado": "APROBADO",
+      "detalle": "HTTP 422 con error en max_rent"
+    },
+    {
+      "codigo": "API-04",
+      "descripcion": "Búsqueda por radio en zona inicial",
+      "resultado": "APROBADO",
+      "detalle": "HTTP 200; 4 inmuebles en radio de 1 km"
+    },
+    {
+      "codigo": "SEG-01",
+      "descripcion": "Protección de publicaciones propias",
+      "resultado": "APROBADO",
+      "detalle": "HTTP 401 sin token"
+    },
+    {
+      "codigo": "SEG-02",
+      "descripcion": "Autorización por rol en moderación",
+      "resultado": "APROBADO",
+      "detalle": "Inquilino autenticado recibe HTTP 403 en moderación"
+    },
+    {
+      "codigo": "UI-01",
+      "descripcion": "Búsqueda en móvil",
+      "resultado": "APROBADO",
+      "detalle": "Mapa visible; sin desbordamiento horizontal a 390 px"
+    },
+    {
+      "codigo": "UI-02",
+      "descripcion": "Lista y detalle de inmueble",
+      "resultado": "APROBADO",
+      "detalle": "4 tarjetas; detalle abierto en http://127.0.0.1:5173/inmuebles/ciudad-quesada/1"
+    },
+    {
+      "codigo": "UI-03",
+      "descripcion": "Pantalla de ingreso",
+      "resultado": "APROBADO",
+      "detalle": "Formulario de ingreso visible"
+    },
+    {
+      "codigo": "UI-04",
+      "descripcion": "Texto de interfaz sin comentario técnico",
+      "resultado": "APROBADO",
+      "detalle": "No hay texto técnico visible"
+    }
+  ]
+}

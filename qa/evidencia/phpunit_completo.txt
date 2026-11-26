@@ -1,0 +1,1 @@
+{"tool":"phpunit","result":"passed","tests":292,"passed":292,"assertions":1576,"duration_ms":58471}

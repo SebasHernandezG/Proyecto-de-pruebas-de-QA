@@ -1,0 +1,17 @@
+
+> frontend@0.0.0 test
+> vitest run --testTimeout 15000
+
+
+ RUN  v5.0.4 C:/Users/Jeff/OneDrive/Documentos/ChatGPT/RoomSearch-QA/frontend
+
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ Test Files  21 passed (21)
+      Tests  365 passed (365)
+   Start at  23:43:19
+   Duration  8.70s (environment 74%, setup 14%, tests 7%, transform 3%, import 2%)
+
+    Isolate  21 workers spawned · ~3.11s startup each (spawn + environment, per file)
+             at least ~2.83s faster with isolate: false — reuses workers across files instead of one per file
+

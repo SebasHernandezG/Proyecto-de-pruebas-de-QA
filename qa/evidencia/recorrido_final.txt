@@ -1,0 +1,11 @@
+APROBADO API-01: HTTP 200; 19 inmuebles en la página
+APROBADO API-02: HTTP 200; 7 resultados, todos apartamento
+APROBADO API-03: HTTP 422 con error en max_rent
+APROBADO API-04: HTTP 200; 4 inmuebles en radio de 1 km
+APROBADO SEG-01: HTTP 401 sin token
+APROBADO SEG-02: Inquilino autenticado recibe HTTP 403 en moderación
+APROBADO UI-01: Mapa visible; sin desbordamiento horizontal a 390 px
+APROBADO UI-02: 4 tarjetas; detalle abierto en http://127.0.0.1:5173/inmuebles/ciudad-quesada/1
+APROBADO UI-03: Formulario de ingreso visible
+APROBADO UI-04: No hay texto técnico visible
+RESUMEN: 10/10 aprobados
